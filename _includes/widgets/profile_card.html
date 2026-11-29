@@ -13,6 +13,16 @@
                             <a target="_blank" href="{{ site.data.profile.cv_link }}"><i class="fas fa-file-alt"></i> [Curriculum Vitae]</a> <br/>
                             {% endif %}
                         </p>
+                        {% if site.data.profile.keywords %}
+                        <p class="profile-keywords">{{ site.data.profile.keywords }}</p>
+                        {% endif %}
+                        {% if site.data.profile.logos %}
+                        <div class="profile-logos">
+                            {% for logo in site.data.profile.logos %}
+                            <a href="{{ logo.url }}" target="_blank" rel="noopener"><img src="{{ logo.src }}" alt="{{ logo.alt }}"></a>
+                            {% endfor %}
+                        </div>
+                        {% endif %}
                         <p class="text-profile-bio">
                             {{ site.data.profile.short_bio }}
                         </p>

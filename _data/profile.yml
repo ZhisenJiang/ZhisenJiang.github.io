@@ -3,7 +3,18 @@ secondary_name: ""
 navbar_name: "Zhisen Jiang's Home Page"
 
 positions:
-  - '<span class="no-break"><img src="assets/images/badges/eth_logo_kurz_pos.png" alt="ETH Zürich" class="inline-badge"/></span> Ph.D. Student, ETH Zürich (2025-Now)'
+  - 'PhD candidate'
+  - 'Automatic Control Laboratory (IfA), ETH Zürich'
+
+keywords: "optimization · game theory · power systems"
+
+logos:
+  - src: assets/images/badges/eth-zurich.webp
+    alt: ETH Zürich
+    url: https://ethz.ch/
+  - src: assets/images/badges/ifa.webp
+    alt: Automatic Control Laboratory (IfA)
+    url: https://control.ee.ethz.ch/
 
 email: "zhijiang@ethz.ch"
 gscholar: 4Dlm4Q4AAAAJ
@@ -20,7 +31,7 @@ linkedin: zhisen-jiang-49520a281
 # xiaohongshu: 5fa2663000000000010068e2
 
 short_bio: >-
-  I am a Ph.D. student at the <a href="https://control.ee.ethz.ch/" target="_blank" rel="noopener">Automatic Control Laboratory (IfA)</a> at <a href="https://ethz.ch/" target="_blank" rel="noopener">ETH Zürich</a>, working with <a href="https://dorfler.ethz.ch/" target="_blank" rel="noopener">Prof. Florian Dörfler</a> and <a href="https://www.bsaver.io/" target="_blank" rel="noopener">Dr. Saverio Bolognani</a>. I received my B.Eng. degree (with honors) in Electrical Engineering from <a href="https://www.ncepu.edu.cn/" target="_blank" rel="noopener">North China Electric Power University</a> and M.S. degree (with honors) in Electrical Engineering from <a href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener">Tsinghua University</a>, China, in 2022 and 2025, respectively.</br></br> I am interested in applying game theory and control theory to <strong>power systems</strong>. In my previous work, I designed peer-to-peer energy trading mechanisms and developed allocation methods for Dynamic Operating Envelopes in distribution networks. Currently, I am working on <strong>co-designing incentives and automation strategies</strong> for transmission and distribution network coordination. In my free time, I enjoy traveling and watching basketball games.</br></br> <span style="color: royalblue;">📢 I am currently conducting theoretical research on <strong>zeroth-order methods for bilevel optimization</strong>, with a focus on nonsmooth analysis and feedback optimization. My research interests remain centered on power systems, particularly <strong>distribution network operation</strong> and <strong>energy markets</strong>. If you are interested in pursuing a thesis or semester project in these areas, feel free to get in touch.</span>
+  I am a Ph.D. student at the <a href="https://control.ee.ethz.ch/" target="_blank" rel="noopener">Automatic Control Laboratory (IfA)</a> at <a href="https://ethz.ch/" target="_blank" rel="noopener">ETH Zürich</a>, working with <a href="https://dorfler.ethz.ch/" target="_blank" rel="noopener">Prof. Florian Dörfler</a> and <a href="https://www.bsaver.io/" target="_blank" rel="noopener">Dr. Saverio Bolognani</a>. I received my B.Eng. degree (with honors) in Electrical Engineering from <a href="https://www.ncepu.edu.cn/" target="_blank" rel="noopener">North China Electric Power University</a> and M.S. degree (with honors) in Electrical Engineering from <a href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener">Tsinghua University</a>, China, in 2022 and 2025, respectively.</br></br> I am interested in applying game theory and control theory to <strong>power systems</strong>. In my previous work, I designed peer-to-peer energy trading mechanisms and developed allocation methods for Dynamic Operating Envelopes in distribution networks. Currently, I am working on <strong>co-designing incentives and automation strategies</strong> for transmission and distribution network coordination. In my free time, I enjoy traveling and watching basketball games.
 
 show_portrait: true
 portrait_url: assets/images/photos/PersonalProfile.jpg
@@ -71,6 +82,7 @@ awards:
   date: 2019-2021
 
 service:
+- name: Reviewer of <a href="https://ieeecss.org/publication/transactions-control-network-systems" target="_blank" rel="noopener">IEEE Transactions on Control of Network Systems</a>
 - name: Reviewer of <a href="https://ieeecss.org/publication/ieee-control-systems-letters" target="_blank" rel="noopener">IEEE Control Systems Letters</a>
 - name: Reviewer of <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5165411">IEEE Transactions on Smart Grid</a>
 - name: Reviewer of <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5963188" target="_blank" rel="noopener">IEEE Transactions on Power Systems</a>

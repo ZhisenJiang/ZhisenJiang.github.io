@@ -1,0 +1,13 @@
+courses:
+- title: "227-0216-00 Computational Control"
+  detail: "ETH Zürich, with Saverio Bolognani"
+- title: "227-0694-00 Game Theory and Control"
+  detail: "ETH Zürich, with Saverio Bolognani"
+
+supervision:
+  completed:
+  - date: "Apr 2026"
+    title: "Modeling Participants in Swissgrid's Voltage Support Program using Inverse Optimization"
+    student: "Jan Benedict Heldmann"
+    type: "Master thesis"
+    supervisors: "Jonas G. Matt, Saverio Bolognani, Florian Dörfler"

@@ -4,16 +4,35 @@
     <h6 class="p-3 mb-0 border-bottom border-gray"><i class="fas fa-rss"></i> News</h6>
     <div class="px-3 pb-1">
         {% for year in news_by_year %}
+        {% assign year_info = site.data.news_years[year.name] %}
         <div class="media py-1 {% if not_first -%}border-top border-gray{%- endif %}">
             {% assign not_first = true %}
-            <div class="mr-3 text-muted my-1">{{ year.name }}</div>
+            <div class="mr-3 text-muted my-1 news-year">{{ year.name }}</div>
             <div class="media-body">
-                {% for item in year.items %}
-                <div class="my-1 d-flex">
-                    <div>{{ item.title }}</div>
-                    <div class="ml-auto mt-auto text-muted no-break"><i>{{ item.date | date: "%b %d" }}</i></div>
+                <a class="news-year-toggle collapsed" data-toggle="collapse" href="#news-{{ year.name }}" role="button" aria-expanded="false" aria-controls="news-{{ year.name }}">
+                    <span class="news-events">
+                        {% if year_info.events %}
+                        {% for event in year_info.events %}<span class="news-event">{{ event }}</span>{% endfor %}
+                        {% else %}
+                        <span class="news-event">{{ year.items | size }} updates</span>
+                        {% endif %}
+                    </span>
+                    <span class="news-year-more ml-auto text-muted no-break">details <i class="fas fa-chevron-down news-chevron"></i></span>
+                </a>
+                {% if year_info.highlight %}
+                <div class="news-highlight">
+                    <div class="news-highlight-label"><i class="fas fa-star"></i> <strong>Highlight:</strong> {{ year_info.highlight.label }}</div>
+                    <embed src="{{ year_info.highlight.pdf }}" type="application/pdf" width="100%" height="600px">
                 </div>
-                {% endfor %}
+                {% endif %}
+                <div class="collapse" id="news-{{ year.name }}">
+                    {% for item in year.items %}
+                    <div class="my-1 d-flex">
+                        <div>{{ item.title }}</div>
+                        <div class="ml-auto mt-auto text-muted no-break"><i>{{ item.date | date: "%b %d" }}</i></div>
+                    </div>
+                    {% endfor %}
+                </div>
             </div>
         </div>
         {% endfor %}

@@ -1,0 +1,50 @@
+---
+layout: default
+title : Teaching
+navbar_name: Teaching
+---
+
+<div class="my-3 p-3 bg-white shadow-sm rounded-sm d-flex align-items-start">
+    <span class="icon-badge orange"><i class="fas fa-bullhorn"></i></span>
+    <div>
+        Interested in a semester project or master thesis? Have a look at my open projects on
+        <a href="https://www.sirop.org/" target="_blank" rel="noopener">SiROP</a>.
+        In addition, students who are interested in optimization (especially bilevel optimization) and game theory,
+        and in their application to power systems, are welcome to
+        <a href="mailto:{{ site.data.profile.email | encode_email }}">contact me directly by email</a>.
+    </div>
+</div>
+
+{% if site.data.teaching.courses %}
+<div class="my-3 bg-white shadow-sm rounded-sm">
+    <h6 class="p-3 mb-0 border-bottom border-gray"><span class="icon-badge blue"><i class="fas fa-chalkboard-teacher"></i></span>Teaching Assistant</h6>
+    <div class="p-3">
+        {% for item in site.data.teaching.courses %}
+        <div class="teaching-item">
+            <div class="teaching-title">{{ item.title }}</div>
+            <div class="small text-muted">{{ item.detail }}</div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}
+
+{% if site.data.teaching.supervision %}
+<div class="my-3 bg-white shadow-sm rounded-sm">
+    <h6 class="p-3 mb-0 border-bottom border-gray"><span class="icon-badge green"><i class="fas fa-user-graduate"></i></span>Student Supervision</h6>
+    <div class="p-3">
+        {% if site.data.teaching.supervision.completed %}
+        <p class="small text-muted text-uppercase font-weight-bold mb-3">Completed</p>
+        {% for item in site.data.teaching.supervision.completed %}
+        <div class="row teaching-item">
+            <div class="col-sm-3 col-md-2 teaching-date">{{ item.date }}</div>
+            <div class="col-sm-9 col-md-10">
+                <div class="teaching-title">{{ item.title }}</div>
+                <div class="small text-muted">{{ item.student }} · {{ item.type }} · with {{ item.supervisors }}</div>
+            </div>
+        </div>
+        {% endfor %}
+        {% endif %}
+    </div>
+</div>
+{% endif %}

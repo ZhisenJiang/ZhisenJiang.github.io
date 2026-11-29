@@ -1,0 +1,16 @@
+# Per-year content for the News toggles. Keys are quoted on purpose (strings, not numbers).
+#   events:    short list shown on the year row (the main conferences and activities)
+#   highlight: optional, always visible under the year row; "pdf" is embedded below the label
+"2026":
+  events:
+    - "Champéry 2026"
+    - "PowerUp 2026 (Boulder)"
+    - "Visiting MIT, talks at MIT and Harvard"
+  highlight:
+    label: "Poster that summarizes my PhD project"
+    pdf: "Figs/Poster%20Champery.pdf"
+"2025":
+  events:
+    - "Started Ph.D. at ETH Zürich"
+    - "Swissgrid visit and talk"
+    - "CDC 2025 (Rio)"

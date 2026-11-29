@@ -2,6 +2,9 @@
 body {
     font-family: "Lato", sans-serif;
     font-weight: 400;
+    font-size: 18px;
+    line-height: 1.65;
+    color: #1b1f23;
     padding-top: 5.0rem;
 }
 
@@ -10,13 +13,40 @@ h1, h2, h3, h4, h5, h6,
     font-weight: 700;
 }
 
+.h1 {
+    font-size: 2.6rem;
+}
+
+h6 {
+    font-size: 1.05rem;
+}
+
+/* Bootstrap's .small is 80% (12.8px at 16px); keep secondary text readable */
+.small, small {
+    font-size: .86em;
+}
+
+.text-muted {
+    color: #555d66 !important;
+}
+
 .text-profile-position {
-    font-weight: 400;
+    font-weight: 600;
+    font-size: 1.05em;
+    line-height: 1.45;
+    margin-bottom: .35rem;
+}
+
+.profile-keywords {
+    color: #0b63c5;
+    font-size: .92em;
+    margin-bottom: .6rem;
 }
 
 .text-profile-bio {
     /* font-family: "Raleway"; */
     font-weight: 400;
+    line-height: 1.7;
 }
 
 .navbar {
@@ -57,5 +87,145 @@ img.lazy {
 
 .email-text {
     font-family: Courier, monospace;
+}
+
+/* Publication list */
+.pub-title {
+    font-size: 1.25rem;
+    line-height: 1.35;
+}
+
+.abstract-links a {
+    margin-right: .5rem;
+}
+
+/* Logos under the keywords (same arrangement as on Saverio's page) */
+.profile-logos {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: .2rem 0 1.3rem;
+}
+
+.profile-logos a {
+    margin-right: 1rem;
+}
+
+.profile-logos img {
+    height: 44px;
+    width: auto;
+}
+
+/* News: one toggle per year */
+.news-year {
+    min-width: 2.9rem;
+}
+
+.news-year-toggle {
+    display: flex;
+    align-items: baseline;
+    padding: .25rem 0;
+    color: #1b1f23;
+    font-weight: 600;
+}
+
+.news-events {
+    flex: 1;
+}
+
+.news-event:not(:last-child)::after {
+    content: "\00b7";
+    margin: 0 1.1rem;
+    color: #9aa1a9;
+}
+
+.news-highlight {
+    margin: .4rem 0 .9rem;
+    padding-left: .9rem;
+    border-left: 3px solid #f0a020;
+}
+
+.news-highlight-label {
+    margin-bottom: .5rem;
+}
+
+.news-highlight-label .fa-star {
+    color: #f0a020;
+}
+
+.news-year-toggle:hover {
+    color: #0b63c5;
+    text-decoration: none;
+}
+
+.news-year-more {
+    font-weight: 400;
+    font-size: .86em;
+    padding-left: .75rem;
+}
+
+.news-chevron {
+    margin-left: .2rem;
+    transition: transform .2s ease;
+}
+
+.news-year-toggle[aria-expanded="true"] .news-chevron {
+    transform: rotate(180deg);
+}
+
+/* Colored icon circles (Teaching page) */
+.icon-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 2rem;
+    height: 2rem;
+    margin-right: .6rem;
+    border-radius: 50%;
+    font-size: .9rem;
+    vertical-align: middle;
+}
+
+.icon-badge.orange { background: #fff0dc; color: #e8590c; }
+.icon-badge.blue   { background: #e2efff; color: #1c7ed6; }
+.icon-badge.green  { background: #e3f6e8; color: #2b8a3e; }
+
+/* Teaching page */
+.teaching-date {
+    color: #555d66;
+    font-size: .86em;
+    padding-top: .2rem;
+}
+
+.teaching-item {
+    margin-bottom: 1rem;
+}
+
+.teaching-item:last-child {
+    margin-bottom: 0;
+}
+
+.teaching-item .teaching-title {
+    font-weight: 700;
+}
+
+/* Phones: less card padding, so the text column is not squeezed */
+@media (max-width: 575.98px) {
+    .profile-logos img {
+        height: 34px;
+    }
+
+    .news-event:not(:last-child)::after {
+        margin: 0 .7rem;
+    }
+
+    .card-body.p-5 {
+        padding: 1.25rem !important;
+    }
+
+    .card-body.p-4 {
+        padding: 1.1rem !important;
+    }
 }
 
