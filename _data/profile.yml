@@ -40,9 +40,10 @@ portrait_caption: >-
 
 education:
 - name: ETH Zürich
-  logo: assets/images/badges/eth_logo_kurz_pos.png
+  logo: assets/images/badges/eth_logo_wordmark.png
   position: Ph.D. in Electrical Engineering
   date: Sep. 2025 - Now
+  note: 'Supervisors: <a href="https://dorfler.ethz.ch/" target="_blank" rel="noopener">Prof. Florian Dörfler</a> and <a href="https://www.bsaver.io/" target="_blank" rel="noopener">Dr. Saverio Bolognani</a>'
 - name: Tsinghua University
   logo: assets/images/badges/tsinghua_logo.png
   position: M.S. in Electrical Engineering (with honors)
@@ -55,12 +56,9 @@ education:
   note: "Rank 1/46 in undergraduate studies, GPA: 94.48/100"
   
 experience:
-- name: ETH Zürich
-  logo: assets/images/badges/eth_logo_kurz_pos.png
-  position: Ph.D. Student (Supervisor is <a href="https://dorfler.ethz.ch/">Prof. Florian Dörfler</a> and <a href="https://www.bsaver.io/">Dr. Saverio Bolognani</a>)
-  date: Sep. 2025 - Now
 - name: Massachusetts Institute of Technology (MIT)
   logo: assets/images/badges/mit_logo.svg
+  logo_scale: 60
   position: Visiting Student (Host is <a href="https://gioele.science/" target="_blank" rel="noopener">Prof. Gioele Zardini</a>)
   date: Sep. 2026
 - name: TsIntergy
@@ -70,16 +68,20 @@ experience:
 
 
 awards:
-- name: 🏆Outstanding Graduate of Beijing (Master)
-  date: 2025
-- name: 🏆Tsinghua University Comprehensive Excellence Scholarship (First Class)
-  date: 2024
-- name: 🎓NCCR Automation Fellowship
-  date: 2024
-- name: 🏆Outstanding Graduate of Beijing (Bachelor)
-  date: 2022
-- name: 🥇3x National Scholarship (2019, 2020, 2021)
-  date: 2019-2021
+- group: Master
+  items:
+  - name: Outstanding Graduate of Beijing
+    date: 2025
+  - name: Tsinghua University Comprehensive Excellence Scholarship (First Class)
+    date: 2024
+  - name: NCCR Automation Fellowship
+    date: 2024
+- group: Bachelor
+  items:
+  - name: Outstanding Graduate of Beijing
+    date: 2022
+  - name: 3x National Scholarship (2019, 2020, 2021; top 0.2% among Chinese students)
+    date: 2019-2021
 
 service:
 - name: Reviewer of <a href="https://ieeecss.org/publication/transactions-control-network-systems" target="_blank" rel="noopener">IEEE Transactions on Control of Network Systems</a>

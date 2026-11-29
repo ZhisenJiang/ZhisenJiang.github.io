@@ -1,0 +1,21 @@
+<div class="my-3 bg-white shadow-sm rounded-sm">
+    <h6 class="p-3 mb-0 border-bottom border-gray">{{ include.title }}</h6>
+    <div class="px-3">
+        {% for item in include.items %}
+        <div class="cv-item">
+            <div class="cv-logo"><img src="{{ item.logo }}" alt="{{ item.name }}"{% if item.logo_scale %} style="width: {{ item.logo_scale }}%"{% endif %}></div>
+            <div class="cv-body">
+                <div class="cv-head">
+                    <div class="cv-name">{{ item.name }}</div>
+                    <div class="cv-date">{{ item.date }}</div>
+                </div>
+                {% if item.dept %}<div class="cv-position">{{ item.dept }}</div>{% endif %}
+                <div class="cv-position">{{ item.position }}</div>
+                {% if item.note %}
+                <div class="cv-note">{{ item.note }}</div>
+                {% endif %}
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>

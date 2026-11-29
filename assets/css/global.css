@@ -191,6 +191,84 @@ img.lazy {
 .icon-badge.blue   { background: #e2efff; color: #1c7ed6; }
 .icon-badge.green  { background: #e3f6e8; color: #2b8a3e; }
 
+/* CV page: items are kept smaller than the card titles (h6 = 1.05rem) */
+.cv-item {
+    display: flex;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.cv-item + .cv-item,
+.cv-row + .cv-row {
+    border-top: 1px solid #eceff2;
+}
+
+.cv-logo {
+    flex: 0 0 104px;
+    width: 104px;
+    height: 56px;
+    margin-right: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cv-logo img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+}
+
+.cv-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.cv-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.cv-name {
+    font-weight: 700;
+    font-size: .94rem;
+    margin-right: 1rem;
+}
+
+.cv-position {
+    font-size: .9rem;
+}
+
+.cv-note {
+    color: #555d66;
+    font-size: .8rem;
+}
+
+.cv-date {
+    color: #555d66;
+    font-size: .85rem;
+    white-space: nowrap;
+}
+
+.cv-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: .6rem 0;
+    font-size: .9rem;
+}
+
+.cv-group-title {
+    margin: 1rem 0 .1rem;
+    font-size: .9rem;
+    font-weight: 700;
+    color: #1b1f23;
+}
+
 /* Teaching page */
 .teaching-date {
     color: #555d66;
@@ -214,6 +292,13 @@ img.lazy {
 @media (max-width: 575.98px) {
     .profile-logos img {
         height: 34px;
+    }
+
+    .cv-logo {
+        flex-basis: 76px;
+        width: 76px;
+        height: 46px;
+        margin-right: .85rem;
     }
 
     .news-event:not(:last-child)::after {

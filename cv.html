@@ -1,0 +1,45 @@
+---
+layout: default
+title : CV
+navbar_name: CV
+---
+
+{% if site.data.profile.education %}
+{% include widgets/cv_entries.html title="Education" items=site.data.profile.education %}
+{% endif %}
+
+{% if site.data.profile.experience %}
+{% include widgets/cv_entries.html title="Experience" items=site.data.profile.experience %}
+{% endif %}
+
+{% if site.data.profile.awards %}
+<div class="my-3 bg-white shadow-sm rounded-sm">
+    <h6 class="p-3 mb-0 border-bottom border-gray">Honors &amp; Awards</h6>
+    <div class="px-3 pb-2">
+        {% for group in site.data.profile.awards %}
+        <div class="cv-group">
+            <p class="cv-group-title">{{ group.group }}</p>
+            {% for item in group.items %}
+            <div class="cv-row">
+                <div>{{ item.name }}</div>
+                <div class="cv-date">{{ item.date }}</div>
+            </div>
+            {% endfor %}
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}
+
+{% if site.data.profile.service %}
+<div class="my-3 bg-white shadow-sm rounded-sm">
+    <h6 class="p-3 mb-0 border-bottom border-gray">Service</h6>
+    <div class="px-3">
+        {% for item in site.data.profile.service %}
+        <div class="cv-row">
+            <div>{{ item.name }}</div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}
