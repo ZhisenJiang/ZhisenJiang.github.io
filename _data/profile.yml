@@ -31,7 +31,7 @@ linkedin: zhisen-jiang-49520a281
 # xiaohongshu: 5fa2663000000000010068e2
 
 short_bio: >-
-  I am a Ph.D. student at the <a href="https://control.ee.ethz.ch/" target="_blank" rel="noopener">Automatic Control Laboratory (IfA)</a> at <a href="https://ethz.ch/" target="_blank" rel="noopener">ETH Zürich</a>, working with <a href="https://dorfler.ethz.ch/" target="_blank" rel="noopener">Prof. Florian Dörfler</a> and <a href="https://www.bsaver.io/" target="_blank" rel="noopener">Prof. Saverio Bolognani</a>. I received my B.Eng. degree (with honors) in Electrical Engineering from <a href="https://www.ncepu.edu.cn/" target="_blank" rel="noopener">North China Electric Power University</a> and M.S. degree (with honors) in Electrical Engineering from <a href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener">Tsinghua University</a>, China, in 2022 and 2025, respectively.</br></br> I am interested in applying game theory and control theory to <strong>power systems</strong>. In my previous work, I designed peer-to-peer energy trading mechanisms and developed allocation methods for Dynamic Operating Envelopes in distribution networks. Currently, I am working on <strong>co-designing incentives and automation strategies</strong> for transmission and distribution network coordination. In my free time, I enjoy traveling and watching basketball games.
+  I am a Ph.D. student at the <a href="https://control.ee.ethz.ch/" target="_blank" rel="noopener">Automatic Control Laboratory (IfA)</a> at <a href="https://ethz.ch/" target="_blank" rel="noopener">ETH Zürich</a>, working with <a href="https://www.bsaver.io/" target="_blank" rel="noopener">Prof. Saverio Bolognani</a> and <a href="https://dorfler.ethz.ch/" target="_blank" rel="noopener">Prof. Florian Dörfler</a>. I received my B.Eng. degree (with honors) in Electrical Engineering from <a href="https://www.ncepu.edu.cn/" target="_blank" rel="noopener">North China Electric Power University</a> and M.S. degree (with honors) in Electrical Engineering from <a href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener">Tsinghua University</a>, China, in 2022 and 2025, respectively.</br></br> I am interested in applying game theory and control theory to <strong>power systems</strong>. In my previous work, I designed peer-to-peer energy trading mechanisms and developed allocation methods for Dynamic Operating Envelopes in distribution networks. Currently, I am working on <strong>co-designing incentives and automation strategies</strong> for transmission and distribution network coordination. In my free time, I enjoy traveling and watching basketball games.
 
 show_portrait: true
 portrait_url: assets/images/photos/PersonalProfile.jpg
@@ -43,7 +43,7 @@ education:
   logo: assets/images/badges/eth_logo_wordmark.png
   position: Ph.D. in Electrical Engineering
   date: Sep. 2025 - Now
-  note: 'Supervisors: <a href="https://dorfler.ethz.ch/" target="_blank" rel="noopener">Prof. Florian Dörfler</a> and <a href="https://www.bsaver.io/" target="_blank" rel="noopener">Prof. Saverio Bolognani</a>'
+  note: 'Supervisors: <a href="https://www.bsaver.io/" target="_blank" rel="noopener">Prof. Saverio Bolognani</a> and <a href="https://dorfler.ethz.ch/" target="_blank" rel="noopener">Prof. Florian Dörfler</a>'
 - name: Tsinghua University
   logo: assets/images/badges/tsinghua_logo.png
   position: M.S. in Electrical Engineering (with honors)
